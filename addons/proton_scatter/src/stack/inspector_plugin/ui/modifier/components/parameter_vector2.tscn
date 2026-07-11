@@ -1,30 +1,30 @@
-[gd_scene load_steps=4 format=3 uid="uid://bjn8ydwp80y7q"]
+[gd_scene format=3 uid="uid://bjn8ydwp80y7q"]
 
-[ext_resource type="Script" path="res://addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/parameter_vector2.gd" id="1"]
+[ext_resource type="Script" uid="uid://domphnsn5ob2i" path="res://addons/proton_scatter/src/stack/inspector_plugin/ui/modifier/components/parameter_vector2.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://bosx22dy64f11" path="res://addons/proton_scatter/icons/clear.svg" id="2"]
 [ext_resource type="Texture2D" uid="uid://gbrmse47gdxb" path="res://addons/proton_scatter/icons/link.svg" id="3_u2lry"]
 
-[node name="ParameterVector2" type="HBoxContainer"]
+[node name="ParameterVector2" type="HBoxContainer" unique_id=586714135]
 anchors_preset = 10
 anchor_right = 1.0
 script = ExtResource("1")
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1176089037]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 5
 text = "Parameter name"
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=567209023]
 layout_mode = 2
 size_flags_horizontal = 0
 mouse_filter = 2
 
-[node name="Panel" type="Panel" parent="MarginContainer"]
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=1595198929]
 layout_mode = 2
 mouse_filter = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer" unique_id=632512014]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
@@ -32,21 +32,21 @@ mouse_filter = 2
 theme_override_constants/margin_left = 6
 theme_override_constants/margin_right = 6
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer" unique_id=788731766]
 layout_mode = 2
 
-[node name="GridContainer" type="GridContainer" parent="MarginContainer/MarginContainer/HBoxContainer"]
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=1983670273]
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer" unique_id=849418885]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer/HBoxContainer"]
+[node name="Label" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer/HBoxContainer" unique_id=853685262]
 modulate = Color(1, 0.447059, 0.368627, 1)
 layout_mode = 2
 text = "x"
 
-[node name="X" type="SpinBox" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer/HBoxContainer"]
+[node name="X" type="SpinBox" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer/HBoxContainer" unique_id=1462025187]
 unique_name_in_owner = true
 layout_mode = 2
 mouse_filter = 1
@@ -55,15 +55,15 @@ step = 0.001
 allow_greater = true
 allow_lesser = true
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer"]
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer" unique_id=28312016]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer/HBoxContainer2"]
+[node name="Label" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer/HBoxContainer2" unique_id=428737391]
 modulate = Color(0.564706, 0.992157, 0.298039, 1)
 layout_mode = 2
 text = "y"
 
-[node name="Y" type="SpinBox" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer/HBoxContainer2"]
+[node name="Y" type="SpinBox" parent="MarginContainer/MarginContainer/HBoxContainer/GridContainer/HBoxContainer2" unique_id=1250987308]
 unique_name_in_owner = true
 layout_mode = 2
 mouse_filter = 1
@@ -72,14 +72,14 @@ step = 0.001
 allow_greater = true
 allow_lesser = true
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/MarginContainer/HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=1649963836]
 layout_mode = 2
 
-[node name="Control" type="Control" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="Control" type="Control" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=547036365]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="ClearButton" type="Button" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="ClearButton" type="Button" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1925432823]
 layout_mode = 2
 size_flags_vertical = 4
 focus_mode = 0
@@ -87,11 +87,11 @@ mouse_filter = 1
 icon = ExtResource("2")
 flat = true
 
-[node name="Control2" type="Control" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="Control2" type="Control" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=517253410]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="LinkButton" type="Button" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="LinkButton" type="Button" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1019443280]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 4
@@ -101,7 +101,7 @@ toggle_mode = true
 icon = ExtResource("3_u2lry")
 flat = true
 
-[node name="Control3" type="Control" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="Control3" type="Control" parent="MarginContainer/MarginContainer/HBoxContainer/VBoxContainer" unique_id=136464992]
 layout_mode = 2
 size_flags_vertical = 3
 

@@ -58,7 +58,8 @@ func _ready() -> void:
 	if not is_inside_tree():
 		return
 
-	_scene_root = _get_local_scene_root(self)
+	_scene_root = _get_local_parent(self)#_get_local_scene_root(self)
+	print_debug(_scene_root.get_path())
 	_migrate_legacy_cache_file()
 
 	# The presence of this node signals "use cached transforms at load time".
@@ -109,11 +110,15 @@ func clear_cache() -> void:
 
 
 func update_cache() -> void:
+	_scene_root = _get_local_parent(self)
+	print_debug(_scene_root.get_path())
+	
 	_ensure_cache_resource_exists()
 
 	_purge_outdated_nodes()
 	_discover_scatter_nodes(_scene_root)
 
+	print_debug("found ", _scatter_nodes.size(), " scatter nodes")
 	if not _local_cache:
 		_local_cache = cache_resource
 
@@ -250,7 +255,16 @@ func _get_local_scene_root(node: Node) -> Node:
 
 	return _get_local_scene_root(parent)
 
+# If the node comes from an instantiated scene, returns the root of that
+# instance. Returns the tree root node otherwise.
+func _get_local_parent(node: Node) -> Node:
 
+	var parent: Node = node.get_parent()
+	if parent is ProtonScatter:
+		return parent
+
+	return _get_local_scene_root(node)
+	
 func _migrate_legacy_cache_file() -> void:
 	if cache_resource:
 		return
